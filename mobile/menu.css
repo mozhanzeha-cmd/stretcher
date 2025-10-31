@@ -1,0 +1,70 @@
+.bars{
+    width: 50px;
+height: 50px;
+background-color: black;
+position: absolute;
+left: 10px;
+top: 10px;
+cursor: pointer;
+.item{
+    width: 80%;
+    height: 2px;
+    background-color: white;
+    position: absolute;
+    left: calc(50% - 80% /2 );
+    &:nth-of-type(1){
+top: calc(50% - 2px / 2 + 5px);
+    }
+    &:nth-of-type(2){
+top: calc(50% - 2px / 2);
+    }
+    &:nth-of-type(3){
+top: calc(50% - 2px / 2 - 5px);
+    }
+}
+}
+.menu {
+  width: 100%;
+  height: 100vh;
+  background-color: #2b2b2b;
+  position: absolute;
+  left: -100%;
+  transition: 600ms;
+  nav {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-flow:column wrap;
+    justify-content: center;
+    column-gap: 10px;
+    div {
+      width: 100%;
+      height: 40px;
+ 
+      a {
+        display: block;
+        width: 100%;
+     text-align: center;
+        line-height: 50px;
+        text-decoration: none;
+        text-transform: capitalize;
+        font-weight: bold;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        color: black;
+        transition: 600ms;
+        &:hover {
+          background-color: blue;
+          color: aqua;
+          transition: 400ms;
+  
+        }
+      }
+    }
+  }
+}
+.active{
+  left: 0;
+}
+.changebgbars{
+  background-color: deeppink;
+}

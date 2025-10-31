@@ -1,0 +1,41 @@
+.menu {
+  width: 100%;
+  height: 50px;
+  background-color: #2b2b2b;
+  position: unset;
+  left: unset;
+  nav {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    column-gap: 10px;
+    div {
+      width: fit-content;
+      height: 100%;
+      background-color: violet;
+      a {
+        display: block;
+        width: fit-content;
+        padding: 0 10px;
+        line-height: 50px;
+        text-decoration: none;
+        text-transform: capitalize;
+        font-weight: bold;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        color: black;
+        transition: 600ms;
+        &:hover {
+          background-color: blue;
+          color: aqua;
+          transition: 400ms;
+  
+        }
+      }
+    }
+  }
+}
+.bars{
+  display: none;
+}
