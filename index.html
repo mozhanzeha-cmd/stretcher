@@ -3,49 +3,34 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>try git</title>
-    <link rel="stylesheet" href="./anything.css/responsive.css" />
-
-    <link
-      rel="stylesheet"
-      href="./mobile/mobile.css"
-      media="only screen and (min-width:340px)"
-    />
-    <link
-      rel="stylesheet"
-      href="./desktop/desktop.css"
-      media="only screen and (min-width:1000px)"
-    />
+    <title>try menu again</title>
+    <link rel="stylesheet" href="./anything.css/main.css" />
   </head>
   <body>
-    <!--#region project-->
+    <!-- #region project-->
     <div class="wrapper">
-      <!--#region menu-->
+      <!-- #region menu-->
       <div class="menu">
         <nav>
           <div><a href="#">home</a></div>
-          <div><a href="#">about</a></div>
-          <div><a href="#">content</a></div>
           <div><a href="#">gallery</a></div>
-          <div><a href="#">video</a></div>
+          <div><a href="#">movie</a></div>
+          <div><a href="#">back</a></div>
         </nav>
       </div>
-      <div class="bars">
-        <div class="item"></div>
-        <div class="item"></div>
-        <div class="item"></div>
-      </div>
-      <!--#end region menu-->
+      <!-- # end region menu-->
     </div>
-
-    <!--#end region-->
+    <div class="bars" tabindex="0">
+      <div class="item"></div>
+      <div class="item"></div>
+      <div class="item"></div>
+    </div>
+    <!-- # end region project-->
     <script>
       let bars = document.querySelector(".bars");
       let menu = document.querySelector(".menu");
-
       bars.addEventListener("click", function () {
         menu.classList.toggle("active");
-        bars.classList.toggle("changebgbars");
       });
     </script>
   </body>
